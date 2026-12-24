@@ -1,18 +1,17 @@
-# Hi there 안녕하세요.👋 I'm 후루룩. 😄
+### 게임 기획자세요?
 
-**About Me**
-- 👀 I was a PM at an IT app company and have held project manager roles in various industries.
-- 💞️ I'm enjoy talking about newly released games.
-- 📫 How to reach me ...
-- 😄 Pronouns: ...Female
-- ⚡ Fun fact: ...
+아니요.
 
+### 그럼 개발자세요?
 
-<hr>
+그것도 아니요.
 
-### Skill & Tools (including low level skill)
+### 그럼 이건 뭐예요?
 
-<p align="left">
- <img src="https://raw.githubusercontent.com/hururuk-games/hururuk-games/main/tool.png"
- alt="C" width="1100" height="95"/>
-</p>
+<a href="https://hururuk-games.github.io/dad-santa/"><img src="https://raw.githubusercontent.com/hururuk-games/hururuk-games/main/tree.gif" alt="아빠 산타" width="100%"></a>
+
+…그러게요.
+
+<br>
+
+[▶ 눌러는 보세요](https://hururuk-games.github.io/dad-santa/)
